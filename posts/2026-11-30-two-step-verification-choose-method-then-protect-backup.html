@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two-Step Verification: Choose the Method, Then Protect the Backup · Daily Life Notes</title>
+  <meta name="description" content="How SMS codes, authenticator apps, security keys and passkeys actually differ, the order to turn them on, and the backup steps that make a lost phone survivable.">
+  <meta name="author" content="Luke Lee">
+  <meta property="og:site_name" content="Daily Life Notes">
+  <meta property="og:title" content="Two-Step Verification: Choose the Method, Then Protect the Backup">
+  <meta property="og:description" content="How SMS codes, authenticator apps, security keys and passkeys actually differ, the order to turn them on, and the backup steps that make a lost phone survivable.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-11-30-two-step-verification-choose-method-then-protect-backup.html">
+  <link rel="stylesheet" href="/daily-life-notes/assets/style.css">
+  <link rel="alternate" type="application/rss+xml" title="Daily Life Notes" href="/daily-life-notes/feed.xml">
+</head>
+<body>
+  <header class="site-head">
+    <a class="brand" href="/daily-life-notes/">Daily Life Notes</a>
+    <nav><a href="/daily-life-notes/">Home</a><a href="/daily-life-notes/about.html">About</a><a href="/daily-life-notes/feed.xml">RSS</a></nav>
+  </header>
+  <main>
+    <article class="post">
+      <p class="crumb"><a href="/daily-life-notes/">Home</a> / November 30, 2026</p>
+      <h1>Two-Step Verification: Choose the Method, Then Protect the Backup</h1>
+      <p class="meta"><time datetime="2026-11-30">November 30, 2026</time> · Luke Lee</p>
+      <p class="tags"><span class="tag">security</span><span class="tag">privacy</span><span class="tag">accounts</span><span class="tag">how-to</span></p>
+      <div class="prose">
+<p>Two-factor authentication is one of the few security settings that genuinely changes the outcome of an attack. A stolen password on its own stops being enough. But the same setting has a failure mode nobody plans for: the day the second factor is the thing you lost.</p>
+<p>Here is how the common second factors actually behave, and what to set up so that losing a phone is an hour of annoyance instead of a week of account recovery.</p>
+<h2>What each option really protects against</h2>
+<p><strong>SMS codes</strong> are the weakest form still in wide use. The code travels over the phone network, and the phone number itself can be moved to another SIM through a carrier support call. That does not make SMS useless — it is far better than a password alone — but it is the option to move away from on accounts that matter most: email, banking, and anything that can reset the others.</p>
+<p><strong>Authenticator apps</strong> generate a six-digit code on the device itself, changing every thirty seconds, derived from a secret shared once at setup. Nothing is sent over the network, so there is nothing to intercept or redirect. This is the sweet spot for most people: much stronger than SMS, and it does not depend on a particular brand of phone.</p>
+<p><strong>Security keys</strong> are small USB or NFC devices you physically touch to sign in. They resist phishing in a way codes never can, because the key checks the real site address before answering, so a convincing fake login page gets nothing. They are excellent for a small number of high-value accounts, and a poor fit for accounts you open in a hurry on a borrowed laptop.</p>
+<p><strong>Passkeys</strong> replace the password entirely and unlock with the phone's face or fingerprint. They are phishing-resistant like security keys and much easier to live with, but their recovery depends on the platform that stores them — Apple's keychain, Google's password manager, or a password manager you chose. Good, once you know where the copy lives.</p>
+<h2>The order to fix things in</h2>
+<p>Start with the account that can reset all the others: your main email. Two-factor there protects everything downstream, including the "forgot password" links for every other service.</p>
+<p>Then the accounts where money or identity moves: banking, payment apps, the mobile carrier account, and any government identity service you use. The carrier account deserves more attention than people give it, because whoever controls it can request a SIM swap and start receiving your SMS codes elsewhere.</p>
+<p>Then everything else, in whatever order you actually use them.</p>
+<h2>Print the backup codes and put them somewhere boring</h2>
+<p>Every serious service hands you one-time backup codes at setup, and most people close the window without looking. Those codes are the difference between "I lost my phone" and "I lost my account". Download them, print them, and keep the paper where you keep your passport — not in a note app on the phone that is about to go missing.</p>
+<p>If the service supports more than one authenticator enrollment, add a second device you keep at home. A tablet enrolled once and left in a drawer is a remarkably effective backup.</p>
+<h2>What to do when the phone is gone</h2>
+<p>Work in this order and you will not lock yourself out of your own life:</p>
+<ol>
+<li>Sign in to the email account from a computer you trust and revoke the session on the lost device.</li>
+<li>Use a backup code to get past the second factor on each account you need.</li>
+<li>Sign out of every device from the account security page, then change the password on the email account first, then the rest.</li>
+<li>Ask the carrier to suspend the SIM, and set a PIN or port-out lock on the account so a swap cannot be requested by someone else.</li>
+<li>Re-enroll the new phone, and print a fresh set of backup codes — the old ones are now spent or suspect.</li>
+</ol>
+<p>Do the same steps if the phone is stolen rather than lost, and add a remote wipe from the phone maker's account page. Do not wait to see whether it turns up.</p>
+<h2>A short annual check</h2>
+<p>Once a year, open the security settings of your main accounts and look at two lists: which devices are signed in, and which second factors are enrolled. Remove phones you no longer own. That old number from three years ago is a back door that still opens, and it is almost always attached to the account you have been meaning to clean up.</p>
+<p>Two-factor authentication is not a box you tick once. It is a set of keys, and keys need to be counted now and then.</p>
+      </div>
+      <p class="back"><a href="/daily-life-notes/">← All notes</a></p>
+    </article>
+
+  </main>
+  <footer class="site-foot">
+    <p>Daily Life Notes — Short, practical reads on IT, safety and everyday life.</p>
+    <p><a href="/daily-life-notes/about.html">About</a> · <a href="/daily-life-notes/privacy.html">Privacy</a> · <a href="/daily-life-notes/feed.xml">RSS</a></p>
+    <p class="tiny">© 2026 Luke Lee. Written and published by a small automation every day.</p>
+  </footer>
+</body>
+</html>
