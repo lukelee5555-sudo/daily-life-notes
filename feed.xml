@@ -5,7 +5,14 @@
     <link>https://lukelee5555-sudo.github.io/daily-life-notes/</link>
     <description>A daily one-page brief on home safety, everyday technology and small life fixes that actually work.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:49:13 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:36:47 +0900</lastBuildDate>
+    <item>
+      <title>Reading a Link Before You Tap It</title>
+      <link>https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-12-09-reading-link-before-tap-it.html</link>
+      <guid isPermaLink="true">https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-12-09-reading-link-before-tap-it.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <description>The part of a web address that decides where you actually go, and the three messages where a fake link lands most often.</description>
+    </item>
     <item>
       <title>Passkeys, Explained Without the Hype: What Changes and What to Check First</title>
       <link>https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-12-08-passkeys-explained-without-hype-changes-check-first.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-11-20-winter-electrical-safety.html</guid>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
       <description>Heating appliances are the leading cause of home fires in the cold months. Twelve checks, most of them under a minute, that catch the mistakes people actually make.</description>
-    </item>
-    <item>
-      <title>Why Your Phone Battery Dies Faster in Winter (and Six Fixes That Work)</title>
-      <link>https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-11-19-phone-battery-cold-weather.html</link>
-      <guid isPermaLink="true">https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-11-19-phone-battery-cold-weather.html</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
-      <description>Cold weather does not damage a lithium battery permanently, but it does make it behave badly for a few hours. What is actually happening, and what genuinely helps.</description>
     </item>
   </channel>
 </rss>
