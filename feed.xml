@@ -5,7 +5,14 @@
     <link>https://lukelee5555-sudo.github.io/daily-life-notes/</link>
     <description>A daily one-page brief on home safety, everyday technology and small life fixes that actually work.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:34:12 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:36:11 +0900</lastBuildDate>
+    <item>
+      <title>Black Ice Looks Like a Wet Patch: A Ten-Minute Frost Check</title>
+      <link>https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-12-20-black-ice-looks-like-wet-patch-ten-minute.html</link>
+      <guid isPermaLink="true">https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-12-20-black-ice-looks-like-wet-patch-ten-minute.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <description>Clear ice on a cold morning takes the colour of the road beneath it. Where it forms, how to walk and drive on it, and what to do after a fall.</description>
+    </item>
     <item>
       <title>Dry Air, Sweating Windows: A Winter Humidity Check in Ten Minutes</title>
       <link>https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-12-19-dry-air-sweating-windows-winter-humidity-check-ten.html</link>
@@ -138,13 +145,6 @@
       <guid isPermaLink="true">https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-12-01-phone-gone-first-thirty-minutes.html</guid>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
       <description>A lost phone is an account problem before it is a hardware problem. The order to lock the device, leave a message on its screen, cut off the SIM and secure the accounts that can reset everything else.</description>
-    </item>
-    <item>
-      <title>Two-Step Verification: Choose the Method, Then Protect the Backup</title>
-      <link>https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-11-30-two-step-verification-choose-method-then-protect-backup.html</link>
-      <guid isPermaLink="true">https://lukelee5555-sudo.github.io/daily-life-notes/posts/2026-11-30-two-step-verification-choose-method-then-protect-backup.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <description>How SMS codes, authenticator apps, security keys and passkeys actually differ, the order to turn them on, and the backup steps that make a lost phone survivable.</description>
     </item>
   </channel>
 </rss>
